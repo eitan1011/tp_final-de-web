@@ -1,0 +1,41 @@
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #BFBFBF;
+}
+
+.contenedor-404 {
+  min-height: 100vh;
+  background-color: #BFBFBF;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.imagen-404 {
+  width: 500px;      /* Cambiá este valor al tamaño que prefieras */
+  max-width: 90%;
+  height: auto;
+}
+.btn-home {
+  margin-top: -120px;
+
+  background-color: #d4af37;
+  color: #111;
+  border: none;
+  border-radius: 10px;
+
+  padding: 12px 28px;
+  font-size: 18px;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+.btn-home:hover {
+  background-color: #e6c65c;
+  transform: scale(1.08);
+}

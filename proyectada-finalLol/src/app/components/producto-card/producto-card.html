@@ -1,0 +1,35 @@
+<div class="card h-100">
+
+  <img
+    [src]="producto.imagen"
+    [alt]="producto.nombre"
+    class="card-img-top imagen-producto">
+
+  <div class="card-body">
+
+    <h5>{{ producto.nombre }}</h5>
+
+    <p>{{ producto.descripcion }}</p>
+
+    <h4 class="precio"><strong>💲{{ producto.precio.toFixed(2) }}</strong></h4>
+
+    <button
+     class="btn btn-primary"
+  [class.efecto-boton]="!realizarCompras && !productoNoDisponible"
+  [disabled]="realizarCompras"
+  (click)="realizarCompra()">
+
+  @if (productoNoDisponible) {
+    Producto no disponible
+  } @else if (!realizarCompras) {
+    Comprar 🛒
+  } @else {
+    Comprado ✓
+  }
+
+
+    </button>
+
+  </div>
+
+</div>

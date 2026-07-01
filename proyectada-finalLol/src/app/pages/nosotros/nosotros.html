@@ -1,0 +1,80 @@
+<section class="nosotros">
+
+    <h1>Acerca de nosotros</h1>
+
+    <div class="nosotros__contenido">
+        <div class="nosotros__principal">
+            <p>
+                ⚽ La Federación Internacional de Fútbol Asociación (FIFA) es el organismo que rige
+                el fútbol, el futsal y el fútbol playa a nivel mundial. Fundada en 1904 en París,
+                reúne hoy a más de 200 asociaciones miembro, siendo una de las organizaciones
+                deportivas más grandes del planeta. 🌍
+            </p>
+
+            <p>
+                🏆 Su labor incluye la organización de torneos como la Copa Mundial de la FIFA
+                —el evento deportivo más visto del mundo—, además de impulsar el desarrollo
+                del fútbol base, 👥 la igualdad de género en el deporte y proyectos sociales en
+                distintos países.
+            </p>
+
+            <p>
+                📍 Con sede central en Zúrich, Suiza, la FIFA trabaja para que el fútbol siga
+                siendo el deporte más universal del mundo. 🇨🇭
+            </p>
+
+            <!-- Placeholder imagen secundaria -->
+            <img src="\1NOSOTROS.jpg" alt="Acerca de la FIFA" class="placeholder-img--secundaria" />
+
+            <p>
+                Además, trabajamos junto a federaciones nacionales para impulsar el fútbol base,
+                la igualdad de género en el deporte y el desarrollo de nuevos talentos.
+            </p>
+
+            <h2>Servicio de ayuda y atención al aficionado</h2>
+            <ol>
+                <li *ngFor="let tema of temasAyuda">
+                    <strong>{{ tema.titulo }}</strong>. {{ tema.texto }}
+                </li>
+            </ol>
+            <!-- Mapa de ubicación -->
+            <h2>Ubicación de la sede</h2>
+            <div class="nosotros__mapa">
+                <iframe src="https://www.google.com/maps?q=FIFA-Strasse+20,+8044+Z%C3%BCrich,+Suiza&output=embed"
+                    width="100%" height="350" style="border:0;" allowfullscreen="true" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+            <!-- Misión, Visión y Valores -->
+            <br>
+            <div class="nosotros__valores">
+                <div class="valor-card" *ngFor="let valor of valores">
+                    <div class="valor-card__icono">{{ valor.icono }}</div>
+                    <h3>{{ valor.titulo }}</h3>
+                    <p>{{ valor.texto }}</p>
+                </div>
+            </div>
+        </div>
+
+        <aside class="nosotros__contacto">
+            <h2>Sede central de FIFA</h2>
+            <div class="tarjeta tarjeta--principal">
+                <img src="/sedeCENTRALsuiza.jpeg" alt="Sede FIFA" class="placeholder-img--tarjeta" />
+                <strong>{{ sedeCentral.nombre }}</strong>
+                <p>{{ sedeCentral.direccion }}</p>
+                <p>{{ sedeCentral.ciudad }}</p>
+                <p>{{ sedeCentral.pais }}</p>
+                <p>{{ sedeCentral.email }}</p>
+            </div>
+
+            <h2>FIFA en el mundo</h2>
+            <div class="tarjeta" *ngFor="let oficina of oficinas">
+                <img [src]="oficina.imagen" [alt]="oficina.nombre" class="placeholder-img--tarjeta" />
+                <strong>{{ oficina.nombre }}</strong>
+                <p>{{ oficina.direccion }}</p>
+                <p>{{ oficina.email }}</p>
+            </div>
+        </aside>
+    </div>
+
+</section>

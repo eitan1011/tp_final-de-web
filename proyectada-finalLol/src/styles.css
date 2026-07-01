@@ -1,0 +1,17 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+.contenido {
+  opacity: 0;
+  animation: aparecer 1s forwards;
+}
+
+.titulo {
+  opacity: 0;
+  animation: slide 0.8s ease forwards;
+  animation-delay: 0.3s;
+}

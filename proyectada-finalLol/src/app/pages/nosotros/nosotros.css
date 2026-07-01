@@ -1,0 +1,154 @@
+:host {
+  display: block;
+  min-height: 100vh;
+}
+
+.nosotros {
+  padding: 3rem 5%;
+  font-family: 'Segoe UI', sans-serif;
+  color: #f5f5f5;
+}
+
+.nosotros > h1 {
+  color: #ffd700;
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+.nosotros__contenido {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+.nosotros__principal {
+  flex: 2;
+  min-width: 300px;
+}
+
+.nosotros__contacto {
+  flex: 1;
+  min-width: 280px;
+}
+
+h2 {
+  color: #ffd700;
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-top: 2rem;
+  margin-bottom: 1rem;
+}
+
+p, li {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+  color: #e0e0e0;
+}
+
+.tarjeta {
+  margin-bottom: 1.5rem;
+}
+
+.tarjeta strong {
+  color: #ffd700;
+}
+
+.tarjeta p {
+  margin: 0.2rem 0;
+  color: #cfcfcf;
+}
+
+/* --- Placeholders --- */
+.placeholder-img {
+  background-color: #1c3158;
+  border: 2px dashed #ffd700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffd700;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.placeholder-img--secundaria {
+  width: 100%;
+  height: 450px;
+  margin: 1.5rem 0;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 2px solid #ffd700;
+}
+
+.placeholder-img--tarjeta {
+  width: 425px;
+  height: 200px;
+  margin-bottom: 0.5rem;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 2px solid #ffd700;
+}
+.nosotros__mapa {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 2px solid #ffd700;
+  margin-top: 1rem;
+}
+
+.nosotros__mapa iframe {
+  display: block;
+}
+.nosotros__valores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.valor-card {
+  flex: 1;
+  min-width: 220px;
+  background-color: #1c3158;
+  border: 1px solid #2a4a7f;
+  border-radius: 10px;
+  padding: 1.5rem;
+  text-align: center;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.valor-card:hover {
+  transform: translateY(-4px);
+  border-color: #ffd700;
+}
+
+.valor-card__icono {
+  font-size: 2.5rem;
+  margin-bottom: 0.8rem;
+}
+
+.valor-card h3 {
+  color: #ffd700;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.6rem;
+}
+
+.valor-card p {
+  color: #cfcfcf;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+.tarjeta--principal {
+  background-color: #1c3158;
+  border: 2px solid #d4af37;
+  border-radius: 10px;
+  padding: 1.2rem;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.15);
+}
+
+.tarjeta--principal strong {
+  color: #d4af37;
+  font-size: 1.2rem;
+}

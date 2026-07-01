@@ -1,0 +1,27 @@
+<section class="contacto">
+
+  <!-- Video de fondo -->
+  <video class="contacto__video" autoplay muted loop playsinline>
+    <source src="/fondoNEBLINA.mp4" type="video/mp4" />
+  </video>
+
+  <!-- Contenido -->
+  <div class="contacto__contenido">
+    <h1>Contáctanos📨</h1>
+    <p>¿tenes alguna duda o sugerencia?, envianos un correo al toke te respondemos</p>
+
+    <form class="contacto__form" (ngSubmit)="enviar()">
+      <label>Nombre</label>
+      <input type="text" name="nombre" [(ngModel)]="nombre" required />
+
+      <label>Email</label>
+      <input type="email" name="email" [(ngModel)]="email" required />
+
+      <label>Consulta o sugerencia</label>
+      <textarea name="mensaje" rows="5" [(ngModel)]="mensaje" required></textarea>
+
+      <button type="submit">Enviar mensaje</button>
+    </form>
+  </div>
+
+</section>

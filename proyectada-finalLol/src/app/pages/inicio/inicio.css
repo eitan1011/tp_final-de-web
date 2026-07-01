@@ -1,0 +1,44 @@
+.hero-video {
+  width: 95%;
+  max-width: 1400px;
+  margin: 30px auto;
+}
+
+.hero-video video {
+  width: 100%;
+  height: 100vh; /* 70% de la altura de la ventana */
+  max-height: 700px;
+  min-height: 450px;
+
+  object-fit: cover;
+  border-radius: 25px;
+  display: block;
+}
+.mundiales {
+  width: 95%;
+  max-width: 1400px;
+  margin: 40px auto;
+  color: white;
+}
+
+.mundiales h2 {
+  text-align: center;
+  color: gold;
+  margin-bottom: 30px;
+}
+
+.mundial {
+  background: #111;
+  padding: 18px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.mundial:hover {
+  transform: scale(1.02);
+}
+
+.mundial h3 {
+  color: #ffd700;
+}

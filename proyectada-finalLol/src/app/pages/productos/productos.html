@@ -1,0 +1,20 @@
+<div class="container mt-4">
+
+  <div class="row">
+
+    @for (p of productos; track p.id) {
+
+      <div class="col-md-4 mb-4 d-flex">
+
+        <app-producto-card
+          [producto]="p"
+          (comprar)="onCompra($event)">
+        </app-producto-card>
+
+      </div>
+
+    }
+
+  </div>
+
+</div>

@@ -1,0 +1,41 @@
+.logo-fifa {
+  margin-right: 40px;
+}
+
+.nav-link {
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  transform: scale(1.1);
+  color: #f0ff23 !important;
+}
+.navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+
+  margin-top: 8px; /* baja los botones */
+}
+.world-cup-title {
+  margin-left: 40px;
+
+  font-size: 2.5rem;      /* más grande */
+  font-weight: 900;       /* negrita */
+  font-style: italic;     /* inclinado */
+  letter-spacing: 4px;
+
+  background: linear-gradient(
+    180deg,
+    #ffd700,
+    #ffb700,
+    #fff1a8
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  text-shadow:
+    0 0 10px rgba(255, 215, 0, 0.4),
+    0 0 20px rgba(255, 215, 0, 0.2);
+} 
